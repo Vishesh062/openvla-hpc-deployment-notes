@@ -18,7 +18,7 @@ The model weights were public ([OpenVLA on Hugging Face](https://huggingface.co/
 
 ## Timeline
 
-The internship ran for 15 weeks from 28 February to mid-June 2025, part-time, alongside coursework.
+The internship ran from February to May 2025, part-time, alongside coursework.
 
 | Weeks | Focus |
 |---|---|
