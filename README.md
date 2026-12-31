@@ -1,6 +1,6 @@
 # OpenVLA on a Shared HPC Server: Deployment Notes
 
-Case study from a 15-week research internship at Macquarie University's [Centre for Applied Artificial Intelligence (CAAI)](https://www.mq.edu.au/research/research-centres-groups-and-facilities/groups/centre-for-applied-artificial-intelligence), deploying Vision-Language-Action (VLA) models for the ALOHA bimanual robot.
+Case study from a research internship (February to May 2025) at Macquarie University's [Centre for Applied Artificial Intelligence (CAAI)](https://www.mq.edu.au/research/research-centres-groups-and-facilities/groups/centre-for-applied-artificial-intelligence), deploying Vision-Language-Action (VLA) models for the ALOHA bimanual robot.
 
 The companion writeup is on Medium: **[Deploying OpenVLA-7B on a Shared HPC Server Without Sudo: Notes from a Failed Fine-Tune](https://medium.com/@vishesh062/deploying-openvla-7b-on-a-shared-hpc-server-without-sudo-notes-from-a-failed-fine-tune-40d6ba370657)**. Read that first if you only have ten minutes. This repo is the structured version with the model comparison, the architecture proposal, and the debugging trail broken out into separate docs.
 
